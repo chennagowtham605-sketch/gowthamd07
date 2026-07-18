@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg1:#f7f9ff;--bg2:#e8f0ff;--card:#ffffff;--accent:#4f46e5}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.container{width:100%;max-width:420px}
+.login-card{background:var(--card);border-radius:12px;padding:28px;box-shadow:0 8px 30px rgba(17,24,39,0.08);border:1px solid rgba(15,23,42,0.02)}
+.login-card h1{font-size:1.5rem;margin-bottom:18px;color:#0f172a}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:0.9rem;margin-bottom:6px;color:#0f172a}
+.field input{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #e6e9ef;font-size:0.95rem}
+.field input:focus{outline:2px solid rgba(79,70,229,0.12);border-color:var(--accent)}
+.error{display:block;margin-top:6px;font-size:0.85rem;color:#b00020;min-height:18px}
+.row-between{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.remember{font-size:0.9rem;color:#0f172a}
+.small-link{font-size:0.9rem;color:var(--accent);text-decoration:none}
+.btn{width:100%;padding:12px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:600;font-size:1rem;cursor:pointer}
+.btn:hover{filter:brightness(1.03)}
+.signup{margin-top:14px;text-align:center;font-size:0.9rem;color:#475569}
+.signup a{color:var(--accent);text-decoration:none}
+@media (max-width:420px){.login-card{padding:20px;border-radius:10px}}
